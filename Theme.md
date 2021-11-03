@@ -18,7 +18,7 @@ The player is being sent to this metropolis with the mission to exterminate thes
 
 **What should the player be on the lookout for?**
 
-The player will be sweeping through multiple buildings in the city, expecting monsters to slay and possible secret passageways to discover. They should be on the lookout for slight differences on a wall or wall-hung props that can both be shot at to reveal these secret rooms.
+The player will be sweeping through multiple buildings in the city, expecting monsters to slay and possible secret passageways to discover. They should be on the lookout for slight differences on a wall (clean vs dirty, slightly off color) or wall-hung props (dartboard, painting, brick sticking out) that can both be shot at to reveal these secret rooms.
 
 **What here is powerful or valuable?**
 
@@ -26,11 +26,11 @@ Enemies will gradually become more difficult to kill, so the arsenal of weapons 
 
 **Who’s really in control here?**
 
-Unbeknownst to the player, they as the protagonist are the one man army that will regain control of the city from these monsters.
+Unbeknownst to the player, they as the protagonist are the one man army that will regain control of the city from these monsters.  I want the player to feel like a hero when they traverse the city, exterminating their foes and taking control of the situation.
 
 **What here is not what it appears to be?**
 
-The player will encounter clues as to how the invasion of the metropolis initially occurred, revealing the darker side of the city's history.
+The player will encounter clues as to how the invasion of the metropolis initially occurred, revealing the darker side of the city's history. Also, the secret rooms will reveal the truth about the city's government. 
 
 Below is my **entire** custom WAD collection for this city-themed map (As of 11/2/2021). Check the [Credits page](https://github.com/JepalenciaGit/CustomQuakeSingleplayer/wiki/Credits) on this wiki to view the WADs within the collection in greater detail.
 
