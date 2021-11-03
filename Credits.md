@@ -1,4 +1,4 @@
-These WADs were found on [https://www.quaddicted.com/files/wads/](Quaddicted.com)
+These WADs were found on [Quaddicted.com](https://www.quaddicted.com/files/wads/)
 Credits to the original publishers of these WADs used in my level:
 
 **Kingpin_Full**
