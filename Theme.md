@@ -32,7 +32,7 @@ Unbeknownst to the player, they as the protagonist are the one man army that wil
 
 The player will encounter clues as to how the invasion of the metropolis initially occurred, revealing the darker, corrupt side of the city's history.
 
-Below is my **entire** custom WAD collection for this city-themed map (As of 11/2/2021). Check the [Credits page](https://github.com/JepalenciaGit/CustomQuakeSingleplayer/wiki/Credits) on this wiki to view the WADs within the collection in greater detail.
+Below is my **entire** custom WAD collection for this city-themed map (As of 11/3/2021). Check the [Credits page](https://github.com/JepalenciaGit/CustomQuakeSingleplayer/wiki/Credits) on this wiki to view the WADs within the collection in greater detail.
 
 ![Custom City WAD](https://docs.google.com/drawings/d/e/2PACX-1vTZ6mzNdEDg5M1BdgC2WqkOI2lm7NJAlgiwGSqaO2YwdiNswqw09xzrs7UxINZn0C42BlQ5HkT6no0e/pub?w=849&h=1093)
 
