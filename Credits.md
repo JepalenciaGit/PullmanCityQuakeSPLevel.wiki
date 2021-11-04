@@ -1,4 +1,4 @@
-These custom WADs were all found on [Quaddicted.com](https://www.quaddicted.com/files/wads/).
+These custom WADs used within my map were all found on [Quaddicted.com](https://www.quaddicted.com/files/wads/).
 
 Credits to the original publishers of these WADs used in my level:
 
