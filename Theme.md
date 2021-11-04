@@ -18,11 +18,11 @@ The player is being sent to this metropolis with the mission to exterminate thes
 
 **What should the player be on the lookout for?**
 
-The player will be sweeping through multiple buildings in the city, expecting monsters to slay and possible secret passageways to discover. They should be on the lookout for slight differences on a wall (clean vs dirty, slightly off color) or wall-hung props (dartboard, painting, brick sticking out) that can both be shot at to reveal these secret rooms.
+The player will be sweeping through multiple buildings in the city, expecting monsters to slay and possible secret passageways to discover. They should be on the lookout for slight differences on a wall (clean vs dirty, slightly off color, brick sticking out) or wall-hung props (dartboards, paintings) that can both be shot at to reveal these secret rooms.
 
 **What here is powerful or valuable?**
 
-Enemies will gradually become more difficult to kill, so the arsenal of weapons the player finds throughout and knowledge of identifying secret rooms will prove to be a valuable advantage on taking these hostiles down.
+Enemies will gradually become more difficult to kill, so the arsenal of weapons the player finds throughout, the knowledge of identifying secret rooms, and using the environment to their advantage will prove to be a valuable advantage on taking these enemies down.
 
 **Who’s really in control here?**
 
@@ -30,10 +30,10 @@ Unbeknownst to the player, they as the protagonist are the one man army that wil
 
 **What here is not what it appears to be?**
 
-The player will encounter clues as to how the invasion of the metropolis initially occurred, revealing the darker side of the city's history. Also, the secret rooms will reveal the truth about the city's government. 
+The player will encounter clues as to how the invasion of the metropolis initially occurred, revealing the darker, corrupt side of the city's history.
 
 Below is my **entire** custom WAD collection for this city-themed map (As of 11/2/2021). Check the [Credits page](https://github.com/JepalenciaGit/CustomQuakeSingleplayer/wiki/Credits) on this wiki to view the WADs within the collection in greater detail.
 
-![Custom City WAD](https://docs.google.com/drawings/d/e/2PACX-1vTZ6mzNdEDg5M1BdgC2WqkOI2lm7NJAlgiwGSqaO2YwdiNswqw09xzrs7UxINZn0C42BlQ5HkT6no0e/pub?w=879&h=464)
+![Custom City WAD](https://docs.google.com/drawings/d/e/2PACX-1vTZ6mzNdEDg5M1BdgC2WqkOI2lm7NJAlgiwGSqaO2YwdiNswqw09xzrs7UxINZn0C42BlQ5HkT6no0e/pub?w=849&h=1093)
 
 
