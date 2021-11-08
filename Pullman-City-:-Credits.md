@@ -1,6 +1,6 @@
-These custom WADs used within my map were all found on [Quaddicted.com](https://www.quaddicted.com/files/wads/).
+All of the custom WADs used within _Pullman City_ were found on [Quaddicted.com](https://www.quaddicted.com/files/wads/).
 
-Credits to the original publishers of these WADs used in my level:
+Credits to the original publishers of these WADs used in my singleplayer level:
 
 **Kingpin Full**
 
