@@ -1,1 +1,1 @@
-Welcome to the _Pullman City_ wiki! _Pullman City_ is my custom singleplayer _Quake_ map focused on reclaiming the metropolis from Quake's control. Please read more about the design process for _Pullman City_ on the pages to the right!
+Welcome to the _Pullman City_ wiki! _Pullman City_ is my custom singleplayer _Quake_ map focused on reclaiming this fictional metropolis from Quake's control. Please read more about the design process for _Pullman City_ on the pages to the right!
