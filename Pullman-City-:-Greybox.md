@@ -1,4 +1,9 @@
 # Greyboxing process
+
+Check out my narrated walkthrough of this first greybox prototype and the design process on YouTube below! Further details about the greyboxing process can be read below the YouTube video.
+
+ [![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=xpgYI5a8bIY)](https://youtu.be/_xpgYI5a8bIY)
+
 Before focusing on the first area (Pullman Station), I created the central hub (Calumet Park) as the remainder of the areas will revolve around this hub. Using the 'prototype' and 'Kingpin' textures, I outlined and realistically scaled the city block's streets and sidewalks to further understand my level's landscape and architecture. For decor, my park includes a skateboarding area to the left, a children's playground hiding behind it, a small pond, and a healthy amount of foliage.
 
 ![Greybox 2 (Calumet Park)](https://docs.google.com/drawings/d/e/2PACX-1vQJVwfJVMqJLEvQ1HC-WEOk4-yAn85yi3EQt4Oq5r292Ykgf60YHwccgjsTzDOCA59bNoqkrBqizxNO/pub?w=1007&h=513)
