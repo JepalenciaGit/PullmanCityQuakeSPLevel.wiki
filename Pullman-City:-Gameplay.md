@@ -1,5 +1,7 @@
 # Combat Encounters Process
 
+ [![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=drCeoAY09Ak&ab)](https://youtu.be/_drCeoAY09Ak&ab)
+
 Before creating my combat encounters for each area, I had considered 'the door problem' and the player's tendency to fight the easy way. Therefore, the majority of my encounters are ambushes that hide these enemies from the player, having them take the initiative in a battle. These ambushes are triggered with invisible walls, item pickups and doors to maintain the unexpectedness of them when players walk across. One challenge was making sure players have plenty of ammo for these encounters, as the first playtest revealed players could run out of ammo quickly if they didn't access the secret areas. This was resolved by simply making the starting ammo pickups large crates, taking up minimal space while providing players a generous ammo pool. Overall, planning these combat encounters was a fun experience that showed me the capabilities of the Quake engine.
 
 # Favorite Combat Encounters
